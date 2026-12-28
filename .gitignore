@@ -1,0 +1,35 @@
+# Secrets, keys and backup contents
+.env
+.env.*
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+*.gpg
+*.asc
+id_rsa*
+id_ed25519*
+known_hosts*
+credentials/
+secrets/
+*.sql
+*.sql.gz
+*.dump
+*.bak
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+backups/
+exports/
+recovery-data/
+
+# Diagnostics
+*.log
+*.pcap
+*.pcapng
+raw-logs/
+__pycache__/
+.DS_Store
+Thumbs.db
